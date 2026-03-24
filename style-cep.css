@@ -1,0 +1,388 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #111;
+    border-bottom: 2px solid #d4af37;
+}
+
+header .container-fluid {
+    padding: 15px 30px;
+}
+
+.logo-placeholder {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #d4af37;
+}
+
+/* Barra de busca */
+form input {
+    border-radius: 30px;
+    padding: 10px 15px;
+    border: none;
+}
+
+form input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #d4af37;
+}
+
+form button {
+    border-radius: 30px;
+    background: #d4af37;
+    border: none;
+    font-weight: bold;
+    color: #111;
+    padding: 8px 25px;
+    transition: all 0.3s;
+}
+
+form button:hover {
+    background: #b8962e;
+    transform: scale(1.05);
+}
+
+/* ================= MAIN ================= */
+main {
+    padding: 40px 20px;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+/* ================= LOGO ================= */
+.logo-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 0;
+}
+
+.logo-placeholder img {
+    width: auto;
+    max-width: 275px;
+    height: auto;
+    max-height: 125px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+.logo-placeholder img:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 3px #d4af37);
+}
+/* ================= ESTILOS ESPECÍFICOS PARA PÁGINA CEP ================= */
+
+/* Header CEP */
+.cep-header {
+    margin-bottom: 30px;
+}
+
+.cep-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.cep-title:after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: #d4af37;
+}
+
+.cep-subtitle {
+    color: #666;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/* Card CEP */
+.cep-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cep-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.cep-card-body {
+    padding: 35px;
+}
+
+/* Form Labels */
+.form-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-control {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 12px 15px;
+    transition: all 0.3s;
+    font-size: 14px;
+}
+
+.form-control:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+    outline: none;
+}
+
+.form-control[readonly] {
+    background-color: #f8f9fa;
+    cursor: default;
+}
+
+/* Input Group */
+.input-group {
+    display: flex;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.input-group .form-control {
+    flex: 1;
+    border-radius: 10px 0 0 10px;
+}
+
+.input-group .btn-consultar {
+    background: #d4af37;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    padding: 12px 25px;
+    font-weight: 600;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.input-group .btn-consultar:hover {
+    background: #b8962e;
+    transform: translateY(-2px);
+    color: #fff;
+}
+
+/* Botões */
+.btn-limpar {
+    background: #f5f5f5;
+    color: #666;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-limpar:hover {
+    background: #e0e0e0;
+    transform: translateY(-2px);
+}
+
+/* Botões de exemplo CEP */
+.btn-exemplo {
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+    padding: 6px 15px;
+    font-size: 13px;
+    color: #666;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.btn-exemplo:hover {
+    background: #d4af37;
+    border-color: #d4af37;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.cep-exemplos {
+    padding: 15px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #111;
+    color: #fff;
+    margin-top: 60px;
+}
+
+.footer .container-fluid {
+    padding: 40px 30px;
+}
+
+.footer-logo {
+    width: 120px;
+    height: 60px;
+    border: 2px solid #d4af37;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 18px;
+    background: #1a1a1a;
+}
+
+.footer h5 {
+    color: #d4af37;
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 8px;
+    cursor: default;
+    transition: color 0.2s;
+}
+
+.footer p:hover {
+    color: #d4af37;
+}
+
+/* ================= RESPONSIVIDADE ================= */
+@media (max-width: 768px) {
+    header .container-fluid {
+        padding: 15px;
+    }
+    
+    header .row > div {
+        margin-bottom: 10px;
+        text-align: center;
+    }
+    
+    header .text-end {
+        text-align: center !important;
+    }
+    
+    .footer .container-fluid {
+        padding: 30px 20px;
+    }
+    
+    .footer-logo {
+        margin: 0 auto 20px auto;
+    }
+    
+    .footer h5 {
+        margin-top: 20px;
+    }
+    
+    .cep-card-body {
+        padding: 20px;
+    }
+    
+    .cep-title {
+        font-size: 28px;
+    }
+    
+    .input-group {
+        flex-direction: row;
+        width: 100%;
+    }
+    
+    .input-group .form-control {
+        border-radius: 10px 0 0 10px;
+        margin-bottom: 0;
+    }
+    
+    .input-group .btn-consultar {
+        border-radius: 0 10px 10px 0;
+        width: auto;
+        margin-top: 0;
+    }
+    
+    .btn-limpar {
+        width: auto;
+        margin-top: 0;
+    }
+    
+    .d-flex.gap-3 {
+        flex-direction: row;
+    }
+    
+    .btn-exemplo {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .cep-title {
+        font-size: 24px;
+    }
+    
+    .cep-subtitle {
+        font-size: 14px;
+    }
+    
+    .form-control {
+        font-size: 13px;
+    }
+    
+    .input-group {
+        flex-direction: row;
+        width: 100%;
+    }
+    
+    .input-group .btn-consultar {
+        white-space: nowrap;
+        padding: 12px 15px;
+    }
+    
+    .d-flex.gap-3 {
+        flex-direction: column;
+    }
+    
+    .btn-limpar {
+        width: 100%;
+    }
+}

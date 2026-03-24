@@ -1,0 +1,363 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #111;
+    border-bottom: 2px solid #d4af37;
+}
+
+header .container-fluid {
+    padding: 15px 30px;
+}
+
+.logo-placeholder {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #d4af37;
+}
+
+/* Barra de busca */
+form input {
+    border-radius: 30px;
+    padding: 10px 15px;
+    border: none;
+}
+
+form input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #d4af37;
+}
+
+form button {
+    border-radius: 30px;
+    background: #d4af37;
+    border: none;
+    font-weight: bold;
+    color: #111;
+    padding: 8px 25px;
+    transition: all 0.3s;
+}
+
+form button:hover {
+    background: #b8962e;
+    transform: scale(1.05);
+}
+
+/* ================= MAIN ================= */
+main {
+    padding: 40px 20px;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ================= LOGO ================= */
+.logo-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 0;
+}
+
+.logo-placeholder img {
+    width: auto;
+    max-width: 275px;
+    height: auto;
+    max-height: 125px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+.logo-placeholder img:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 3px #d4af37);
+}
+/* ================= CARDS ================= */
+.card {
+    background: #fff;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.card-img-placeholder {
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.card-img-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.card:hover .card-img-placeholder img {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 15px;
+    text-align: center;
+}
+
+.card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.card p span {
+    font-weight: bold;
+    color: #d4af37;
+}
+
+/* Card Grande */
+.card-large .card-img-placeholder {
+    height: 350px;
+}
+
+.card-large h2 {
+    font-size: 24px;
+}
+
+.card-large p {
+    font-size: 16px;
+}
+
+/* Card Médio */
+.card-medium .card-img-placeholder {
+    height: 250px;
+}
+
+.card-medium h2 {
+    font-size: 20px;
+}
+
+/* Card Pequeno */
+.card-small .card-img-placeholder {
+    height: 180px;
+}
+
+.card-small h2 {
+    font-size: 16px;
+}
+
+.card-small p {
+    font-size: 13px;
+}
+
+/* Input Group */
+.input-group {
+    display: flex;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.input-group .form-control {
+    flex: 1;
+    text-align: left;
+    max-width: none;
+    border-radius: 10px 0 0 10px;
+}
+
+.input-group .btn {
+    background: #d4af37;
+    border: none;
+    color: #fff;
+    padding: 12px 25px;
+    font-weight: bold;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.input-group .btn:hover {
+    background: #b8962e;
+}
+
+.input-group .btn-outline-secondary {
+    background: #f0f0f0;
+    color: #333;
+    border: 1px solid #ddd;
+    width: 32px;
+    padding: 0;
+}
+
+.input-group .btn-outline-secondary:hover {
+    background: #d4af37;
+    color: #fff;
+    border-color: #d4af37;
+}
+
+/* Para os cards de produto (mantém os botões de quantidade pequenos) */
+.card .input-group {
+    width: 150px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.card .input-group .form-control {
+    max-width: 50px;
+    text-align: center;
+    flex: none;
+}
+
+.card .input-group .btn {
+    width: 32px;
+    padding: 0;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #111;
+    color: #fff;
+    margin-top: 60px;
+}
+
+.footer .container-fluid {
+    padding: 40px 30px;
+}
+
+.footer-logo {
+    width: 120px;
+    height: 60px;
+    border: 2px solid #d4af37;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 18px;
+    background: #1a1a1a;
+}
+
+.footer h5 {
+    color: #d4af37;
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 8px;
+    cursor: default;
+    transition: color 0.2s;
+}
+
+.footer p:hover {
+    color: #d4af37;
+}
+
+/* ================= RESPONSIVIDADE ================= */
+@media (max-width: 992px) {
+    .card-large .card-img-placeholder {
+        height: 280px;
+    }
+    
+    .card-medium .card-img-placeholder {
+        height: 220px;
+    }
+    
+    .card-small .card-img-placeholder {
+        height: 160px;
+    }
+}
+
+@media (max-width: 768px) {
+    header .container-fluid {
+        padding: 15px;
+    }
+    
+    header .row > div {
+        margin-bottom: 10px;
+        text-align: center;
+    }
+    
+    header .text-end {
+        text-align: center !important;
+    }
+    
+    .card-large .card-img-placeholder {
+        height: 220px;
+    }
+    
+    .card-medium .card-img-placeholder {
+        height: 200px;
+    }
+    
+    .card-small .card-img-placeholder {
+        height: 140px;
+    }
+    
+    .footer .container-fluid {
+        padding: 30px 20px;
+    }
+    
+    .footer-logo {
+        margin: 0 auto 20px auto;
+    }
+    
+    .footer h5 {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-large h2 {
+        font-size: 20px;
+    }
+    
+    .card h2 {
+        font-size: 16px;
+    }
+}
